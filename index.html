@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA DENTAL DUBAI | أورا دنتال دبي</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B1117',
+            gold: '#C8A96E',
+            'gold-light': '#E2C992',
+            pearl: '#F8F9FA',
+            charcoal: '#151D26'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Cairo"', 'sans-serif'],
+            serif: ['"Playfair Display"', '"Cairo"', 'serif'],
+            arabic: ['"Cairo"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    [dir="rtl"] body {
+      font-family: 'Cairo', sans-serif;
+    }
+    .glass-nav {
+      background: rgba(11, 17, 23, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(200, 169, 110, 0.18);
+    }
+    .ba-container {
+      position: relative;
+      overflow: hidden;
+      user-select: none;
+      touch-action: none;
+    }
+    .ba-after {
+      position: absolute;
+      inset: 0;
+      width: 50%;
+      overflow: hidden;
+    }
+    .ba-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 3px;
+      background: #C8A96E;
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-white antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 inset-x-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold to-gold-light flex items-center justify-center text-obsidian font-bold text-xl shadow-lg shadow-gold/20">A</div>
+        <div>
+          <span class="block font-serif text-lg tracking-wider text-white leading-none" data-en="AURA DENTAL" data-ar="أورا دنتال">AURA DENTAL</span>
+          <span class="block text-[10px] tracking-[0.25em] text-gold uppercase mt-1" data-en="JBR • DIFC DUBAI" data-ar="دبي • جيه بي آر • مركز دبي المالي">JBR • DIFC DUBAI</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm text-gray-300">
+        <a href="#services" class="hover:text-gold transition" data-en="Services" data-ar="الخدمات">Services</a>
+        <a href="#results" class="hover:text-gold transition" data-en="Results" data-ar="النتائج">Results</a>
+        <a href="#specialists" class="hover:text-gold transition" data-en="Specialists" data-ar="الأطباء">Specialists</a>
+        <a href="#booking" class="hover:text-gold transition" data-en="Book Visit" data-ar="احجز موعداً">Book Visit</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button id="langToggle" onclick="toggleLanguage()" class="px-3.5 py-2 rounded-full border border-gold/40 text-gold text-xs font-semibold hover:bg-gold hover:text-obsidian transition">
+          العربية
+        </button>
+        <a href="#booking" class="hidden sm:inline-flex items-center px-5 py-2.5 rounded-full bg-gold text-obsidian text-xs font-bold tracking-wide hover:bg-gold-light transition shadow-lg shadow-gold/20" data-en="Book Consultation" data-ar="استشارة فورية">
+          Book Consultation
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2000&q=80" alt="Dubai Skyline Luxury" class="w-full h-full object-cover opacity-20" />
+      <div class="absolute inset-0 bg-gradient-to-b from-obsidian/80 via-obsidian/90 to-obsidian"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/10 border border-gold/30 text-gold text-xs font-semibold tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+          <span data-en="DHA LICENSED • LUXURY COSMETIC DENTISTRY" data-ar="مرخص من هيئة الصحة بدبي • طب أسنان تجميلي فاخر">DHA LICENSED • LUXURY COSMETIC DENTISTRY</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold leading-tight text-white">
+          <span data-en="Architectural Smiles Crafted in the Heart of" data-ar="ابتسامات مصممة بدقة هندسية في قلب">Architectural Smiles Crafted in the Heart of</span>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold via-gold-light to-gold" data-en=" Dubai" data-ar=" دبي"> Dubai</span>
+        </h1>
+
+        <p class="text-gray-300 text-base sm:text-lg max-w-2xl leading-relaxed" data-en="Experience German precision digital smile design, ultra-thin porcelain veneers, and painless laser dentistry with 0% Tabby & Tamara installments." data-ar="اختبر دقة التصميم الرقمي للابتسامة، عدسات الفينير فائقة الرقة، وطب الأسنان بالليزر بدون ألم مع إمكانية التقسيط 0% عبر تابي وتمارا.">
+          Experience German precision digital smile design, ultra-thin porcelain veneers, and painless laser dentistry with 0% Tabby & Tamara installments.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#booking" class="px-8 py-4 rounded-full bg-gold text-obsidian font-bold text-sm hover:bg-gold-light transition shadow-xl shadow-gold/25" data-en="Book Free 3D Scan" data-ar="احجز فحص 3D مجاني">
+            Book Free 3D Scan
+          </a>
+          <a href="#services" class="px-8 py-4 rounded-full border border-white/20 text-white font-semibold text-sm hover:border-gold hover:text-gold transition" data-en="Explore Treatments" data-ar="استكشف العلاجات">
+            Explore Treatments
+          </a>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="pt-6 border-t border-white/10 grid grid-cols-3 gap-4 max-w-lg">
+          <div>
+            <p class="text-2xl font-bold text-gold">4.9/5</p>
+            <p class="text-xs text-gray-400" data-en="1,400+ Google Reviews" data-ar="+1,400 تقييم جوجل">1,400+ Google Reviews</p>
+          </div>
+          <div>
+            <p class="text-2xl font-bold text-white">0%</p>
+            <p class="text-xs text-gray-400" data-en="Tabby & Tamara" data-ar="تقسيط تابي وتمارا">Tabby & Tamara</p>
+          </div>
+          <div>
+            <p class="text-2xl font-bold text-white">24h</p>
+            <p class="text-xs text-gray-400" data-en="VIP Lab Turnaround" data-ar="تجهيز مختبر VIP">VIP Lab Turnaround</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="relative rounded-3xl overflow-hidden border border-gold/25 shadow-2xl shadow-black/60 bg-charcoal">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80" alt="Modern Dental Clinic Interior" class="w-full h-[460px] object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div>
+          <div class="absolute bottom-5 inset-x-5 p-4 rounded-2xl bg-obsidian/80 backdrop-blur-md border border-gold/20 flex items-center justify-between">
+            <div>
+              <p class="text-xs text-gold font-semibold" data-en="Signature Hollywood Smile" data-ar="ابتسامة هوليود الملكية">Signature Hollywood Smile</p>
+              <p class="text-sm font-bold text-white mt-0.5" data-en="Starting from AED 799/mo" data-ar="تبدأ من 799 درهم شهرياً">Starting from AED 799/mo</p>
+            </div>
+            <a href="#booking" class="px-4 py-2 rounded-xl bg-gold text-obsidian text-xs font-bold hover:bg-gold-light transition" data-en="Claim Offer" data-ar="احجز العرض">Claim Offer</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-24 bg-charcoal border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-gold text-xs font-bold tracking-[0.25em] uppercase" data-en="Comprehensive Care" data-ar="رعاية متكاملة">Comprehensive Care</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-white mt-3" data-en="Tailored Dental Excellence" data-ar="حلول طب الأسنان المصممة لك">Tailored Dental Excellence</h2>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="flex flex-wrap justify-center gap-3 mb-12">
+        <button onclick="filterServices('cosmetic')" class="service-tab px-6 py-2.5 rounded-full text-sm font-semibold bg-gold text-obsidian transition" data-tab="cosmetic" data-en="Cosmetic" data-ar="التجميل">Cosmetic</button>
+        <button onclick="filterServices('implants')" class="service-tab px-6 py-2.5 rounded-full text-sm font-semibold bg-obsidian text-gray-300 border border-white/10 hover:border-gold transition" data-tab="implants" data-en="Implants & Surgery" data-ar="الزراعة والجراحة">Implants & Surgery</button>
+        <button onclick="filterServices('ortho')" class="service-tab px-6 py-2.5 rounded-full text-sm font-semibold bg-obsidian text-gray-300 border border-white/10 hover:border-gold transition" data-tab="ortho" data-en="Aligners & Whitening" data-ar="التقويم والتبييض">Aligners & Whitening</button>
+      </div>
+
+      <div id="servicesGrid" class="grid md:grid-cols-3 gap-6">
+        <!-- Cosmetic Cards -->
+        <div class="service-card cosmetic p-7 rounded-3xl bg-obsidian border border-white/10 hover:border-gold/50 transition group">
+          <div class="w-12 h-12 rounded-2xl bg-gold/10 text-gold flex items-center justify-center text-xl mb-5">✦</div>
+          <h3 class="text-xl font-bold text-white mb-2" data-en="Ultra-Thin Veneers" data-ar="عدسات الفينير فائقة الرقة">Ultra-Thin Veneers</h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-6" data-en="Swiss E-max porcelain veneers crafted without aggressive tooth shaving for a natural, translucent glow." data-ar="عدسات إيماكس سويسرية فائقة الرقة بدون برد جائر للأسنان لمظهر طبيعي ومشرق.">Swiss E-max porcelain veneers crafted without aggressive tooth shaving for a natural, translucent glow.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/10">
+            <span class="text-gold font-bold text-sm" data-en="AED 1,250 / tooth" data-ar="1,250 درهم / سن">AED 1,250 / tooth</span>
+            <a href="#booking" class="text-xs text-white group-hover:text-gold transition font-semibold" data-en="Book →" data-ar="احجز ←">Book →</a>
+          </div>
+        </div>
+
+        <div class="service-card cosmetic p-7 rounded-3xl bg-obsidian border border-white/10 hover:border-gold/50 transition group">
+          <div class="w-12 h-12 rounded-2xl bg-gold/10 text-gold flex items-center justify-center text-xl mb-5">◈</div>
+          <h3 class="text-xl font-bold text-white mb-2" data-en="Digital Smile Design" data-ar="التصميم الرقمي للابتسامة">Digital Smile Design</h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-6" data-en="Preview your final smile in 3D before starting treatment using facial symmetry mapping." data-ar="شاهد ابتسامتك النهائية بتقنية ثلاثية الأبعاد قبل بدء العلاج مع تحليل تناسق الوجه.">Preview your final smile in 3D before starting treatment using facial symmetry mapping.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/10">
+            <span class="text-gold font-bold text-sm" data-en="Complimentary Scan" data-ar="فحص مجاني">Complimentary Scan</span>
+            <a href="#booking" class="text-xs text-white group-hover:text-gold transition font-semibold" data-en="Book →" data-ar="احجز ←">Book →</a>
+          </div>
+        </div>
+
+        <div class="service-card cosmetic p-7 rounded-3xl bg-obsidian border border-white/10 hover:border-gold/50 transition group">
+          <div class="w-12 h-12 rounded-2xl bg-gold/10 text-gold flex items-center justify-center text-xl mb-5">✧</div>
+          <h3 class="text-xl font-bold text-white mb-2" data-en="Composite Bonding" data-ar="التجميل المباشر بالكومبوزيت">Composite Bonding</h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-6" data-en="Single-visit artistic sculpting to close gaps, repair chips, and enhance tooth proportions." data-ar="نحت تجميلي في جلسة واحدة لإغلاق الفراغات وتعديل شكل الأسنان بدون تخدير.">Single-visit artistic sculpting to close gaps, repair chips, and enhance tooth proportions.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/10">
+            <span class="text-gold font-bold text-sm" data-en="AED 650 / tooth" data-ar="650 درهم / سن">AED 650 / tooth</span>
+            <a href="#booking" class="text-xs text-white group-hover:text-gold transition font-semibold" data-en="Book →" data-ar="احجز ←">Book →</a>
+          </div>
+        </div>
+
+        <!-- Implants Cards -->
+        <div class="service-card implants hidden p-7 rounded-3xl bg-obsidian border border-white/10 hover:border-gold/50 transition group">
+          <div class="w-12 h-12 rounded-2xl bg-gold/10 text-gold flex items-center justify-center text-xl mb-5">◆</div>
+          <h3 class="text-xl font-bold text-white mb-2" data-en="Swiss Dental Implants" data-ar="زراعة الأسنان السويسرية">Swiss Dental Implants</h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-6" data-en="Straumann titanium implants with lifetime warranty and guided 3D painless placement." data-ar="زراعات ستراومان السويسرية بضمان مدى الحياة وتقنية التوجيه الرقمي بدون ألم.">Straumann titanium implants with lifetime warranty and guided 3D painless placement.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/10">
+            <span class="text-gold font-bold text-sm" data-en="AED 3,900" data-ar="3,900 درهم">AED 3,900</span>
+            <a href="#booking" class="text-xs text-white group-hover:text-gold transition font-semibold" data-en="Book →" data-ar="احجز ←">Book →</a>
+          </div>
+        </div>
+
+        <div class="service-card implants hidden p-7 rounded-3xl bg-obsidian border border-white/10 hover:border-gold/50 transition group">
+          <div class="w-12 h-12 rounded-2xl bg-gold/10 text-gold flex items-center justify-center text-xl mb-5">❖</div>
+          <h3 class="text-xl font-bold text-white mb-2" data-en="Full Arch All-on-4" data-ar="ترميم الفك الكامل All-on-4">Full Arch All-on-4</h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-6" data-en="Complete smile restoration in 48 hours with sedation dentistry for total comfort." data-ar="استعادة كاملة للأسنان خلال 48 ساعة مع خيارات التهدئة لراحة تامة.">Complete smile restoration in 48 hours with sedation dentistry for total comfort.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/10">
+            <span class="text-gold font-bold text-sm" data-en="Custom Quote" data-ar="حسب الحالة">Custom Quote</span>
+            <a href="#booking" class="text-xs text-white group-hover:text-gold transition font-semibold" data-en="Book →" data-ar="احجز ←">Book →</a>
+          </div>
+        </div>
+
+        <div class="service-card implants hidden p-7 rounded-3xl bg-obsidian border border-white/10 hover:border-gold/50 transition group">
+          <div class="w-12 h-12 rounded-2xl bg-gold/10 text-gold flex items-center justify-center text-xl mb-5">✚</div>
+          <h3 class="text-xl font-bold text-white mb-2" data-en="Laser Gum Contouring" data-ar="تجميل اللثة بالليزر">Laser Gum Contouring</h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-6" data-en="Sculpt uneven gum lines cleanly with zero stitches and rapid healing." data-ar="تعديل خط اللثة بدقة عالية بدون غرز وبفترة تعافٍ سريعة جداً.">Sculpt uneven gum lines cleanly with zero stitches and rapid healing.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/10">
+            <span class="text-gold font-bold text-sm" data-en="AED 1,200" data-ar="1,200 درهم">AED 1,200</span>
+            <a href="#booking" class="text-xs text-white group-hover:text-gold transition font-semibold" data-en="Book →" data-ar="احجز ←">Book →</a>
+          </div>
+        </div>
+
+        <!-- Ortho Cards -->
+        <div class="service-card ortho hidden p-7 rounded-3xl bg-obsidian border border-white/10 hover:border-gold/50 transition group">
+          <div class="w-12 h-12 rounded-2xl bg-gold/10 text-gold flex items-center justify-center text-xl mb-5">◎</div>
+          <h3 class="text-xl font-bold text-white mb-2" data-en="Invisalign Diamond" data-ar="تقويم إنفزلاين الشفاف">Invisalign Diamond</h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-6" data-en="Virtually invisible clear aligners with remote progress tracking via smartphone." data-ar="قوالب تقويم شفافة تماماً مع متابعة ذكية للنتائج عبر الهاتف.">Virtually invisible clear aligners with remote progress tracking via smartphone.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/10">
+            <span class="text-gold font-bold text-sm" data-en="From AED 9,500" data-ar="من 9,500 درهم">From AED 9,500</span>
+            <a href="#booking" class="text-xs text-white group-hover:text-gold transition font-semibold" data-en="Book →" data-ar="احجز ←">Book →</a>
+          </div>
+        </div>
+
+        <div class="service-card ortho hidden p-7 rounded-3xl bg-obsidian border border-white/10 hover:border-gold/50 transition group">
+          <div class="w-12 h-12 rounded-2xl bg-gold/10 text-gold flex items-center justify-center text-xl mb-5">☼</div>
+          <h3 class="text-xl font-bold text-white mb-2" data-en="Philips Zoom Whitening" data-ar="تبييض فيليبس زوم">Philips Zoom Whitening</h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-6" data-en="Up to 8 shades brighter in a single 45-minute session with desensitizing serum." data-ar="تفتيح حتى 8 درجات في جلسة واحدة مدتها 45 دقيقة مع سيروم ضد الحساسية.">Up to 8 shades brighter in a single 45-minute session with desensitizing serum.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/10">
+            <span class="text-gold font-bold text-sm" data-en="AED 999" data-ar="999 درهم">AED 999</span>
+            <a href="#booking" class="text-xs text-white group-hover:text-gold transition font-semibold" data-en="Book →" data-ar="احجز ←">Book →</a>
+          </div>
+        </div>
+
+        <div class="service-card ortho hidden p-7 rounded-3xl bg-obsidian border border-white/10 hover:border-gold/50 transition group">
+          <div class="w-12 h-12 rounded-2xl bg-gold/10 text-gold flex items-center justify-center text-xl mb-5">◇</div>
+          <h3 class="text-xl font-bold text-white mb-2" data-en="AirFlow Cleaning" data-ar="تنظيف الأسنان بتقنية AirFlow">AirFlow Cleaning</h3>
+          <p class="text-sm text-gray-400 leading-relaxed mb-6" data-en="Warm water spa-grade plaque removal ideal for coffee lovers and veneers care." data-ar="تنظيف لطيف بالماء الدافئ لإزالة التصبغات، مثالي لمحبي القهوة والعناية بالفينير.">Warm water spa-grade plaque removal ideal for coffee lovers and veneers care.</p>
+          <div class="flex items-center justify-between pt-4 border-t border-white/10">
+            <span class="text-gold font-bold text-sm" data-en="AED 350" data-ar="350 درهم">AED 350</span>
+            <a href="#booking" class="text-xs text-white group-hover:text-gold transition font-semibold" data-en="Book →" data-ar="احجز ←">Book →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Before & After Section -->
+  <section id="results" class="py-24 bg-obsidian">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-12">
+        <span class="text-gold text-xs font-bold tracking-[0.25em] uppercase" data-en="Real Transformations" data-ar="تحولات حقيقية">Real Transformations</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-white mt-3" data-en="Slide to Compare Results" data-ar="اسحب للمقارنة بين قبل وبعد">Slide to Compare Results</h2>
+      </div>
+
+      <div id="baSlider" class="ba-container rounded-3xl border border-gold/30 h-[340px] sm:h-[460px] shadow-2xl cursor-ew-resize">
+        <!-- Before (Base) -->
+        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1400&q=80" alt="Before Smile" class="w-full h-full object-cover grayscale contrast-75" />
+        <!-- After (Overlay) -->
+        <div id="baAfter" class="ba-after">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1400&q=80" alt="After Smile" class="w-full h-full object-cover max-w-none" id="baAfterImg" />
+        </div>
+        <div id="baHandle" class="ba-handle">
+          <div class="w-10 h-10 rounded-full bg-gold text-obsidian font-bold flex items-center justify-center shadow-lg absolute top-1/2 -translate-y-1/2 -translate-x-1/2 text-xs">
+            ↔
+          </div>
+        </div>
+        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-obsidian/80 text-white text-xs font-semibold" data-en="BEFORE" data-ar="قبل">BEFORE</span>
+        <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-gold text-obsidian text-xs font-bold" data-en="AFTER" data-ar="بعد">AFTER</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specialists Section -->
+  <section id="specialists" class="py-24 bg-charcoal border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-14">
+        <span class="text-gold text-xs font-bold tracking-[0.25em] uppercase" data-en="Board Certified" data-ar="نخبة الأطباء">Board Certified</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-white mt-3" data-en="Meet Our Dubai Specialists" data-ar="تعرّف على أخصائيينا في دبي">Meet Our Dubai Specialists</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="rounded-3xl overflow-hidden bg-obsidian border border-white/10">
+          <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80" alt="Dr. Tariq Al Mansoori" class="w-full h-80 object-cover object-top" />
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-white" data-en="Dr. Tariq Al Mansoori" data-ar="د. طارق المنصوري">Dr. Tariq Al Mansoori</h3>
+            <p class="text-gold text-xs font-semibold mt-1" data-en="Cosmetic & Veneers Specialist (UK)" data-ar="أخصائي تجميل الأسنان والفينير">Cosmetic & Veneers Specialist (UK)</p>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden bg-obsidian border border-white/10">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Dr. Layla Haddad" class="w-full h-80 object-cover object-top" />
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-white" data-en="Dr. Layla Haddad" data-ar="د. ليلى حداد">Dr. Layla Haddad</h3>
+            <p class="text-gold text-xs font-semibold mt-1" data-en="Invisalign Diamond Orthodontist" data-ar="أخصائية تقويم الأسنان الشفاف">Invisalign Diamond Orthodontist</p>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden bg-obsidian border border-white/10">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80" alt="Dr. Stefan Weber" class="w-full h-80 object-cover object-top" />
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-white" data-en="Dr. Stefan Weber" data-ar="د. ستيفان ويبر">Dr. Stefan Weber</h3>
+            <p class="text-gold text-xs font-semibold mt-1" data-en="Oral Implantologist (Germany)" data-ar="استشاري زراعة الأسنان (ألمانيا)">Oral Implantologist (Germany)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp Booking Concierge -->
+  <section id="booking" class="py-24 bg-obsidian border-t border-white/5">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <div class="p-8 sm:p-12 rounded-3xl bg-charcoal border border-gold/30 shadow-2xl">
+        <div class="text-center mb-8">
+          <span class="text-gold text-xs font-bold tracking-[0.25em] uppercase" data-en="VIP Concierge" data-ar="خدمة الحجز الفوري">VIP Concierge</span>
+          <h2 class="text-3xl font-serif font-bold text-white mt-2" data-en="Book via WhatsApp" data-ar="احجز موعدك عبر واتساب">Book via WhatsApp</h2>
+          <p class="text-gray-400 text-sm mt-2" data-en="Receive an instant response from our Dubai patient coordinator." data-ar="احصل على رد فوري من منسقة المرضى في دبي.">Receive an instant response from our Dubai patient coordinator.</p>
+        </div>
+
+        <form onsubmit="sendWhatsApp(event)" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input type="text" id="custName" required placeholder="Full Name / الاسم الكامل" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-white/15 text-white text-sm focus:border-gold focus:outline-none" />
+            <input type="tel" id="custPhone" required placeholder="+971 50 XXX XXXX" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-white/15 text-white text-sm focus:border-gold focus:outline-none" />
+          </div>
+          <select id="custService" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-white/15 text-white text-sm focus:border-gold focus:outline-none">
+            <option value="Veneers / Hollywood Smile">Veneers / Hollywood Smile</option>
+            <option value="Invisalign Aligners">Invisalign Aligners</option>
+            <option value="Swiss Dental Implants">Swiss Dental Implants</option>
+            <option value="Philips Zoom Whitening">Philips Zoom Whitening</option>
+          </select>
+          <button type="submit" class="w-full py-4 rounded-xl bg-gold text-obsidian font-bold text-sm hover:bg-gold-light transition shadow-lg shadow-gold/25" data-en="Confirm & Open WhatsApp →" data-ar="تأكيد والمتابعة عبر واتساب ←">
+            Confirm & Open WhatsApp →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 bg-obsidian border-t border-white/10 text-center text-xs text-gray-500">
+    <p>© 2026 AURA DENTAL DUBAI • DIFC & JBR, Dubai, United Arab Emirates. Demo Template for Agency Pitch.</p>
+  </footer>
+
+  <script>
+    let currentLang = 'en';
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      const html = document.documentElement;
+      html.setAttribute('lang', currentLang);
+      html.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+      document.getElementById('langToggle').innerText = currentLang === 'en' ? 'العربية' : 'English';
+
+      document.querySelectorAll('[data-en]').forEach(el => {
+        el.innerText = el.getAttribute(`data-${currentLang}`);
+      });
+    }
+
+    function filterServices(category) {
+      document.querySelectorAll('.service-tab').forEach(btn => {
+        const isActive = btn.getAttribute('data-tab') === category;
+        btn.className = isActive
+          ? 'service-tab px-6 py-2.5 rounded-full text-sm font-semibold bg-gold text-obsidian transition'
+          : 'service-tab px-6 py-2.5 rounded-full text-sm font-semibold bg-obsidian text-gray-300 border border-white/10 hover:border-gold transition';
+      });
+
+      document.querySelectorAll('.service-card').forEach(card => {
+        if (card.classList.contains(category)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Before/After Slider Logic
+    const slider = document.getElementById('baSlider');
+    const after = document.getElementById('baAfter');
+    const handle = document.getElementById('baHandle');
+    const afterImg = document.getElementById('baAfterImg');
+
+    function syncAfterWidth() {
+      afterImg.style.width = slider.offsetWidth + 'px';
+    }
+    window.addEventListener('resize', syncAfterWidth);
+    syncAfterWidth();
+
+    let isDragging = false;
+    function updateSlider(clientX) {
+      const rect = slider.getBoundingClientRect();
+      let pos = ((clientX - rect.left) / rect.width) * 100;
+      pos = Math.max(5, Math.min(95, pos));
+      after.style.width = pos + '%';
+      handle.style.left = pos + '%';
+    }
+
+    slider.addEventListener('mousedown', (e) => { isDragging = true; updateSlider(e.clientX); });
+    window.addEventListener('mouseup', () => { isDragging = false; });
+    window.addEventListener('mousemove', (e) => { if (isDragging) updateSlider(e.clientX); });
+
+    slider.addEventListener('touchstart', (e) => { isDragging = true; updateSlider(e.touches[0].clientX); });
+    window.addEventListener('touchend', () => { isDragging = false; });
+    window.addEventListener('touchmove', (e) => { if (isDragging) updateSlider(e.touches[0].clientX); });
+
+    function sendWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('custName').value;
+      const phone = document.getElementById('custPhone').value;
+      const service = document.getElementById('custService').value;
+      const msg = encodeURIComponent(`Hello Aura Dental Dubai! My name is ${name} (${phone}). I would like to book a consultation for: ${service}.`);
+      window.open(`https://wa.me/971500000000?text=${msg}`, '_blank');
+    }
+  </script>
+</body>
+</html>
